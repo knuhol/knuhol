@@ -1,6 +1,6 @@
 # Hi, I'm Knut Holm 👋
 
-**Frontend Engineer · Engineering Leader · Long-distance Hiker · Technical Wreck Diver**
+**Software Engineer · Engineering Leader · Long-distance Hiker · Technical Wreck Diver**
 
 Based in Sweden 🇸🇪
 
