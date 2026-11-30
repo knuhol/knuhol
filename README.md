@@ -1,32 +1,72 @@
-<h1 align="center">Hi 👋, I'm Knut Holm</h1>
-<h3 align="center">Experienced Frontend Developer based in Sweden</h3>
+# Hi, I'm Knut Holm 👋
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=knuhol" alt="knuhol" /></a> </p>
+**Frontend Engineer · Engineering Leader · Long-distance Hiker · Technical Wreck Diver**
 
-- 🔭 I’m currently working on [svedsko-blog](https://github.com/knuhol/svedsko-blog)
+Based in Sweden 🇸🇪
 
-- 🌱 I’m currently learning **NextJS**
+I'm an experienced software engineer with a strong background in
+frontend development, technical leadership and engineering management.
 
-- 👨‍💻 All of my projects are available at [https://knuhol.tech](https://knuhol.tech)
+I care about building intuitive digital products, solving complex
+technical problems and creating software that remains understandable,
+maintainable and adaptable over time.
 
-- 📝 I regulary write articles on [https://svedsko.blog](https://svedsko.blog)
+## What I care about
 
-- 💬 Ask me about **React, JavaScript and responsive design**
+- Software architecture and long-term maintainability
+- Clean, readable and well-structured code
+- Intuitive user interfaces and thoughtful user experiences
+- Developer experience and engineering practices
+- Open-source software and self-hosted infrastructure
+- Helping engineers and teams reach their full potential
 
-- 📫 How to reach me **knut.holm28@gmail.com**
+## Featured project
 
-- 📄 Know about my experiences [https://knuhol.tech](https://knuhol.tech)
+### 🥾 Knut vandrar
 
-- ⚡ Fun fact **I am passionate about diving to very old shipwrecks 🤿**
+An open-source platform dedicated to my long-distance hiking adventures
+across Sweden, combining my passion for software engineering and
+exploring the wilderness.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/knuhol" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="knuhol" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/knuhol" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="knuhol" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/3780766" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="3780766" height="30" width="40" /></a>
-</p>
+- Interactive maps and GPX route visualization
+- Live GPS tracking through Garmin inReach
+- Hiking statistics and progress analysis
+- Multilingual hiking journals
+- Custom content management system
+- Self-hosted infrastructure
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+Built with Next.js, React, TypeScript, Python, FastAPI, PostgreSQL
+and Docker.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=knuhol&show_icons=true&locale=en" alt="knuhol" /></p>
+[Visit website](https://knut.vandrar.se) ·
+[Explore source code](https://github.com/knuhol/knut-vandrar)
+
+## Technologies
+
+**Frontend**
+
+React · Next.js · TypeScript · JavaScript · HTML · CSS · Tailwind CSS
+
+**Backend & Data**
+
+Python · FastAPI · Node.js · PostgreSQL · REST APIs
+
+**Infrastructure & Tooling**
+
+Docker · Linux · Bash · Git · GitHub · Traefik
+
+## Beyond the keyboard
+
+When I'm not writing code, you'll most likely find me somewhere
+in the Swedish wilderness or beneath the surface of the Baltic Sea.
+
+- 🥾 Long-distance hiking
+- 🤿 Technical diving and historic shipwreck exploration
+- ⛵ Sailing and maritime history
+
+## Find me online
+
+[Knut vandrar](https://knut.vandrar.se) ·
+[LinkedIn](https://linkedin.com/in/knuhol) ·
+[Stack Overflow](https://stackoverflow.com/users/3780766) ·
+[Email](mailto:knut@holm.blue)
